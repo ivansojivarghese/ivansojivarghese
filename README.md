@@ -2,6 +2,11 @@
 
 I'm an **engineer & builder** with a keen interest in **Artificial Intelligence**. I enjoy learning (unlearning & relearning) new concepts to solve the world's greatest challenges.
 
+#### Current:
+<ul>
+  <li>Application Developer at IBM.</li>
+</ul>
+
 #### Past:
 <ul>
   <li>Interned at <a href="https://www.infosys.com/" target="_blank">Infosys</a> via <a href="https://www.infosys.com/instep.html" target="_blank">InStep</a>, building a multi-agent AI system for automated code refactoring, cutting audit effort and boosting LLM efficiency.</li>
