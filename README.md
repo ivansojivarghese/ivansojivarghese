@@ -4,7 +4,7 @@ I'm an **engineer & builder** with a keen interest in **Artificial Intelligence*
 
 #### Current:
 <ul>
-  <li>Application Developer at IBM.</li>
+  <li>Application Developer at <a href="https://www.ibm.com/us-en" target="_blank">IBM</a>.</li>
 </ul>
 
 #### Past:
